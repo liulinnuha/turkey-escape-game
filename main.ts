@@ -1,9 +1,10 @@
-// Gobble Run — The Great Turkey Escape (Node 22, standard library only). The game
-// is this directory's game/ folder, plain static files a desktop browser loads
-// offline (game/index.html and its scripts, no library and no network request), and
-// the program hands it in: it copies game/ and screenshots/ from beside this file
-// to /output and writes /output/dossier.json, the summary the judge reads, with the
-// vendored make.fun library. Leave vendor/makefun-game.ts as it is: the scorer
+// Gobble Run v2 — The Great Turkey Escape (Node 22, standard library only).
+// The game is this directory's game/ folder: plain static files a desktop
+// browser loads offline (game/index.html and its ES modules, no library and
+// no network request). This program hands it in: it copies game/ and
+// screenshots/ from beside this file to /output and writes
+// /output/dossier.json, the summary the judge reads, with the vendored
+// make.fun library. Leave vendor/makefun-game.ts as it is: the scorer
 // requires dossier.json to be byte for byte what its own copy writes.
 //
 // Serve the game locally with any static server pointed at game/, for example

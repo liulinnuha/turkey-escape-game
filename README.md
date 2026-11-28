@@ -4,7 +4,7 @@
 
 # Gobble Run — The Great Turkey Escape
 
-A turkey escape game: outrun the farmer across the farmyard in your browser.
+A turkey escape game: outrun the farmer from the farmyard through the barn to the kitchen in your browser.
 
 Run it: `python3 -m http.server 8080 --directory game`, then open http://localhost:8080
 
